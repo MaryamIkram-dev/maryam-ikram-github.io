@@ -1,215 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./index.css">
-    <link rel="shortcut icon" href="#" sizes="16x16" type="image/png"> 
-    <title>Your Name</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maryam Ikram Portfolio</title>
+  <style>
+    /* ===== Reset & Base styles ===== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+    a {
+      color: #0077cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* ===== Container ===== */
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+      border-bottom: 2px solid #eee;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      color: #111;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+    /* ===== Section Titles ===== */
+    h2 {
+      color: #0077cc;
+      margin: 30px 0 15px;
+      border-bottom: 2px solid #0077cc;
+      padding-bottom: 5px;
+      font-weight: 600;
+    }
+    /* ===== Skills ===== */
+    ul.skills {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    ul.skills li {
+      background: #0077cc;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    /* ===== Contact ===== */
+    .contact-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    .contact-list li {
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+    /* ===== Projects ===== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      background: #fdfdfd;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      transition: box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+    .project-title {
+      font-weight: 600;
+      color: #0077cc;
+      margin-bottom: 8px;
+    }
+    .project-date {
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 12px;
+    }
+    .project-desc {
+      font-size: 0.95rem;
+      color: #333;
+    }
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+      margin-top: 40px;
+    }
+    /* ===== Responsive ===== */
+    @media (max-width: 600px) {
+      ul.skills {
+        justify-content: center;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header class="intro">
-        <div class="container">
-            <h1>Your Name</h1>
-            <p class="subtext">something like a tag line</p>
-        </div>
-        <img class="image" src="./images/userimage.png" alt="Your Name">
+
+  <div class="container">
+    <header>
+      <h1>Maryam Ikram</h1>
+      <p>BS Data Science Student at COMSATS University Lahore | Shopify Developer | Digital Marketer | Dropshipping Specialist</p>
     </header>
-    <div class="section_1">
-        <h2 class="abtm">A little about me</h2>
-        <section class="details">
-            <div class="summary">
-                <br/>
-                <h2>Hello!!! &#128075</h2>
-                <br/>
-                <p class="summary_text">
-                    Add a little Description about yourself here
-                    (I preffer 3 sentences atmost but its upto you)
-                </p>
-            </div>
-            <div class="contactme">
-                <h2 class="cntwme">Connect with me </h2>
-                <div class="socials">
-                    <ul class="social_list">
-                        <li class="github">
-                            <a href="your Github profile URl">
-                                <img src="./images/icons/contact/github.svg" alt="github" srcset="">
-                            </a>
-                        </li>
-                        <li class="twitter">
-                            <a href="your Twitter profile URL">
-                                <img src="./images/icons/contact/twitter.svg" alt="twitter" srcset="">
-                            </a>    
-                        </li>
-                        <li class="linkedin">
-                            <a href="your Linkedin profile URL">
-                                <img src="./images/icons/contact/linked.svg" alt="linkedin" srcset="">
-                            </a>
-                        </li>
-                        <li class="gmail">
-                            <a href="mailto:your Email">
-                                <img src="./images/icons/contact/gmail.svg" alt="gmail" srcset="">
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-    </div>
-    <div class=skills>
-            <h2 class="heading">
-                Some of my skills
-            </h2>
-            <div class="skills_list">
-                <h3>Skill 1</h3>
-                <div class="skill1">
-                    <div class="progress"><span>75%</span></div>
-                </div>
-                <h3>Skill 2</h3>
-                <div class="skill3">
-                    <div class="progress"><span>70%</span></div>
-                </div>
-                <h3>Skill 3</h3>
-                <div class="skill4">
-                    <div class="progress"><span>60%</span></div>
-                </div>
-            </div>
-    </div>
-    <div class="othertech">
-        <h2>Tech I'm familiar with</h2>
-        <div class="techgrid">
-            <div class="tech">
-                <img src="./images/icons/tech/python.svg" alt="" srcset="">
-                <p>Python</p>
-            </div>
-            <div class="tech">
-                <img src="./images/icons/tech/javascript.svg" alt="" srcset="">
-                <p>Javascript</p>
-            </div>
-            <div class="tech">
-                <img src="./images/icons/tech/arduino-1.svg" alt="" srcset="">
-                <p>Arduino</p>
-            </div>
-            
-            <div class="tech">
-                <img src="./images/icons/tech/C++.svg" alt="" srcset="">
-                <p>C++</p>
-            </div>
-        </div>
-    </div>
-    <div class="experience">
-        <h2 class="head">Experience</h2>
-        <section class="timeline-section">
-            <div class="timeline-items">
-                    <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-date">Start Date - End Date</div>
-                            <div class="timeline-content">
-                                <h3>Experience post</h3>
-                                <p>Experience company/organization</p>
-                            </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Start Date - End Date</div>
-                        <div class="timeline-content">
-                            <h3>Experience post</h3>
-                            <p>Experience company/organization</p>
-                        </div>
-                    </div>
-            </div>
-    </div>
-    <div class="vol-experience">
-        <h2 class="head">Volunteering Experience</h2>
-        <section class="timeline-section">
-            <div class="timeline-items">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">Start Date - End Date</div>
-                    <div class="timeline-content">
-                        <h3>Volunteering post</h3>
-                        <p>Volunteering organization</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">Start Date - End Date</div>
-                    <div class="timeline-content">
-                        <h3>Volunteering post</h3>
-                        <p>Volunteering organization</p>
-                    </div>
-                </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">Start Date - End Date</div>
-                        <div class="timeline-content">
-                            <h3>Volunteering post</h3>
-                            <p>Volunteering organization</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-    </div>
-    <div class="education">
-        <h2 class="head">Education</h2>
-        <section class="timeline-section">
-            <div class="timeline-items">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">Start Date - End Date</div>
-                    <div class="timeline-content">
-                        <h3>Course Name</h3>
-                        <p>Institute Name</p>
-                    </div>
-                </div>
-            </div>
-    </div>
-    <div class="projects">
-        <h2 class="head">Projects</h2>
-        <div class="project-area">
-            <div class="project-card">
-                    <div class="project-details">
-                        <img class="project-image" src="./images/projects/project.png" alt="" srcset="">
-                        <div class="project-tittle">Project 1</div>
-                        <div class="project-date">Start Date - End Date</div>
-                        <div class="project-about">
-                            Some Details About project
-                        </div>
-                        <a class="project-link" href="Link to your" class="project-link">Learn more</a>
-                    </div>
-            </div>
-            <div class="project-card">
-                <div class="project-details">
-                    <img class="project-image" src="./images/projects/project.png" alt="" srcset="">
-                    <div class="project-tittle">Project 2</div>
-                    <div class="project-date">Start Date - End Date</div>
-                    <div class="project-about">
-                        Some Details About project
-                    </div>
-                    <a class="project-link" href="Link to your" class="project-link">Learn more</a>
-                </div>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>Shopify Development</li>
+        <li>Dropshipping</li>
+        <li>Digital Marketing</li>
+        <li>HTML / CSS / JavaScript</li>
+        <li>WordPress & WooCommerce</li>
+        <li>Amazon Affiliate Marketing</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <div class="project-title">Ecommerce Store Setup</div>
+          <div class="project-date">Jan 2024 - Present</div>
+          <div class="project-desc">Built a custom Shopify store for a fashion brand with automation & optimized checkout process.</div>
         </div>
         <div class="project-card">
-            <div class="project-details">
-                <img class="project-image" src="./images/projects/project.png" alt="" srcset="">
-                <div class="project-tittle">Project 3</div>
-                <div class="project-date">Start Date - End Date</div>
-                <div class="project-about">
-                    Some Details About project
-                </div>
-                <a class="project-link" href="Link to your" class="project-link">Learn more</a>
-            </div>
-    </div>
+          <div class="project-title">Dropshipping Campaign</div>
+          <div class="project-date">Nov 2023 - Dec 2023</div>
+          <div class="project-desc">Managed winning Facebook Ads strategy that increased sales by 30% in 2 months.</div>
         </div>
-    </div>
-    <div class="resume">
-        <h2>
-        Here's 
-        <a href="Link to your Resume">
-            My Resume
-        </a>
-    </h2>
-    </div>
+        <!-- Add more projects as you want -->
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:ikrammaryam167@gmail.com">ikrammaryam167@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/maryamikram" target="_blank" rel="noopener">linkedin.com/in/maryamikram</a></li>
+        <li>GitHub: <a href="https://github.com/maryam-ikram" target="_blank" rel="noopener">github.com/maryam-ikram</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2025 Maryam Ikram | All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll for internal links (if you add nav links later)
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(anchor.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
 </body>
 </html>
